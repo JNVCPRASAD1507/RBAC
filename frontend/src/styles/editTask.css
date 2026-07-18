@@ -1,0 +1,88 @@
+.edit-task
+{
+    margin-top: 70px;
+    margin-left: 250px;
+    padding: 30px;
+    min-height: calc(100vh - 70px);
+    background: #f4f6f9;
+}
+
+.edit-task h2
+{
+    font-size: 32px;
+    color: #267e34;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+
+.edit-task-form
+{
+    max-width: 600px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+.edit-task-form input,.edit-task-form textarea
+{
+    width: 100%;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+    resize: vertical;
+}
+
+.edit-task-form input:focus,.edit-task-form textarea:focus
+{
+    border-color: #267e34;
+    box-shadow: 0 0 6px #267e34;
+}
+
+
+.edit-task-form button
+{
+    width: 100%;
+    padding: 14px;
+    background: #92ca9b;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.edit-task-form button:hover
+{
+    background: #267e34;
+}
+
+
+@media (max-width: 768px)
+{
+
+    .edit-task
+    {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .edit-task-form
+    {
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    .edit-task h2
+    {
+        font-size: 28px;
+    }
+}

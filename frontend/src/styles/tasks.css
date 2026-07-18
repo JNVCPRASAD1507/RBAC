@@ -1,0 +1,120 @@
+.tasks
+{
+    margin-top: 70px;
+    margin-left: 250px;
+    padding: 30px;
+    min-height: calc(100vh - 70px);
+    background: #f4f6f9;
+}
+
+.tasks h2
+{
+    font-size: 32px;
+    color: #267e34;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.tasks table
+{
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+.tasks thead
+{
+    background: #267e34;
+}
+
+.tasks thead th
+{
+    color: #ffffff;
+    padding: 16px;
+    text-align: left;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+
+.tasks tbody td
+{
+    padding: 15px;
+    font-size: 16px;
+    border-bottom: 1px solid #d6e9d5;
+}
+
+
+.tasks tbody tr:nth-child(even)
+{
+    background: #f8fafc;
+}
+
+
+.tasks tbody tr:hover
+{
+    background: #c1e6ce;
+    transition: background 0.3s ease;
+}
+
+
+.tasks tbody td:last-child
+{
+    font-weight: 600;
+}
+
+.edit-btn
+{
+    background: #267e34;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.edit-btn:hover
+{
+    background: #84cea0;
+}
+
+.tasks tbody tr td:last-child:contains("Pending")
+{
+    color: #d97706;
+}
+
+.pending
+{
+    color: #d97706;
+    font-weight: 600;
+}
+
+.completed
+{
+    color: #16a34a;
+    font-weight: 600;
+}
+
+
+@media (max-width: 768px)
+{
+
+    .tasks
+    {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .tasks table
+    {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}

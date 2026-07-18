@@ -1,0 +1,73 @@
+.projects
+{
+    margin-top: 70px;
+    margin-left: 250px;
+    padding: 30px;
+    min-height: calc(100vh - 70px);
+    background: #f4f6f9;
+}
+
+.projects h2
+{
+    color: #267e34;
+    font-size: 32px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.projects table
+{
+    width: 100%;
+    border-collapse: collapse;
+    background: #fafafa;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.projects thead
+{
+    background: #267e34;
+}
+
+.projects thead th
+{
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-size: 17px;
+}
+
+.projects tbody td
+{
+    padding: 15px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 16px;
+}
+
+.projects tbody tr:nth-child(even)
+{
+    background: #f9fafb;
+}
+
+.projects tbody tr:hover3
+{
+    background: #dee1e6;
+    transition: 0.3s;
+}
+
+@media (max-width:768px)
+{
+
+    .projects
+    {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .projects table
+    {
+        display: block;
+        overflow-x: auto;
+    }
+}

@@ -1,0 +1,70 @@
+.profile
+{
+    margin-top: 70px;
+    margin-left: 250px;
+    padding: 30px;
+    min-height: calc(100vh - 70px);
+    background: #f4f6f9;
+}
+
+
+.profile h2
+{
+    font-size: 32px;
+    color: #267e34;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+
+.profile-card
+{
+    max-width: 500px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+.profile-card p
+{
+    font-size: 18px;
+    margin-bottom: 18px;
+    color: #374151;
+    line-height: 1.6;
+}
+
+.profile-card strong
+{
+    display: inline-block;
+    width: 80px;
+    color: #1e3a8a;
+}
+
+
+@media (max-width: 768px)
+{
+
+    .profile
+    {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .profile-card
+    {
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    .profile-card p
+    {
+        font-size: 16px;
+    }
+
+    .profile-card strong
+    {
+        width: 70px;
+    }
+}
